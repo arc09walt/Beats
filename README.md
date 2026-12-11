@@ -25,21 +25,6 @@ repo and GitHub will notify you when a new release posts. That's
 the whole mailing list — we collect nothing, GitHub just tells
 you.
 
-## Tip jar
-
-Free — and a tip is never asked for before the work can be
-inspected. Run it first. Play with it. Check it yourself. If it
-earned it, there is a tip door inside the app, and the jar is
-here too — tip once, tip again next month, or never; it works
-exactly the same either way:
-
-<p align="center">
-  <a href="https://cash.app/$streamplay"><strong>💸 Tip Beats</strong></a>
-</p>
-
-One button. It opens Cash App — you pick the amount there and
-confirm.
-
 ## What this edition is
 
 - **Front of house** — press play and the beat runs: the house
